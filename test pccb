@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Philippine Chamber of Commerce in Belgium (PCCB)</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f7f9fb;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(90deg, #003366, #0055a4);
+      color: white;
+      text-align: center;
+      padding: 30px 10px;
+    }
+
+    header img {
+      height: 70px;
+      vertical-align: middle;
+    }
+
+    h1 {
+      display: inline-block;
+      margin-left: 15px;
+      font-size: 2em;
+      vertical-align: middle;
+    }
+
+    nav {
+      background-color: #004080;
+      text-align: center;
+      padding: 10px;
+    }
+
+    nav select {
+      padding: 6px 10px;
+      font-size: 1em;
+      border: none;
+      border-radius: 5px;
+      background: white;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 40px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    h2 {
+      color: #004080;
+      border-bottom: 2px solid #004080;
+      padding-bottom: 5px;
+    }
+
+    p, li {
+      line-height: 1.6;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    footer {
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    a {
+      color: #004080;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        display: block;
+        margin: 10px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="logo-placeholder.png" alt="PCCB Logo">
+    <h1>Philippine Chamber of Commerce in Belgium (PCCB)</h1>
+  </header>
+
+  <nav>
+    <label for="language" style="color:white; font-weight:bold;">Language: </label>
+    <select id="language" onchange="setLanguage(this.value)">
+      <option value="en">English</option>
+      <option value="nl">Nederlands</option>
+      <option value="fr">Français</option>
+      <option value="de">Deutsch</option>
+    </select>
+  </nav>
+
+  <main>
+    <section class="about">
+      <h2 data-lang-en="About the PCCB" data-lang-nl="Over de PCCB" data-lang-fr="À propos de la PCCB" data-lang-de="Über die PCCB">
+        About the PCCB
+      </h2>
+      <p
+        data-lang-en="The Philippine Chamber of Commerce in Belgium (PCCB) is a non-profit organization that aims to promote and strengthen economic, trade, and cultural relations between the Philippines and Belgium. PCCB serves as a bridge between Filipino and Belgian entrepreneurs, encouraging partnerships, investments, and mutual understanding."
+        data-lang-nl="De Filippijnse Kamer van Koophandel in België (PCCB) is een non-profitorganisatie die tot doel heeft de economische, handels- en culturele betrekkingen tussen de Filipijnen en België te bevorderen en te versterken. De PCCB fungeert als brug tussen Filippijnse en Belgische ondernemers, en stimuleert samenwerking en investeringen."
+        data-lang-fr="La Chambre de commerce philippine en Belgique (PCCB) est une organisation à but non lucratif qui vise à promouvoir et renforcer les relations économiques, commerciales et culturelles entre les Philippines et la Belgique. La PCCB sert de passerelle entre les entrepreneurs philippins et belges."
+        data-lang-de="Die Philippinische Handelskammer in Belgien (PCCB) ist eine gemeinnützige Organisation, die darauf abzielt, die wirtschaftlichen, handelsbezogenen und kulturellen Beziehungen zwischen den Philippinen und Belgien zu fördern und zu stärken. Die PCCB dient als Brücke zwischen philippinischen und belgischen Unternehmern.">
+        The Philippine Chamber of Commerce in Belgium (PCCB) is a non-profit organization that aims to promote and strengthen economic, trade, and cultural relations between the Philippines and Belgium. PCCB serves as a bridge between Filipino and Belgian entrepreneurs, encouraging partnerships, investments, and mutual understanding.
+      </p>
+    </section>
+
+    <section class="goals">
+      <h2 data-lang-en="Our Goals" data-lang-nl="Onze Doelen" data-lang-fr="Nos Objectifs" data-lang-de="Unsere Ziele">Our Goals</h2>
+      <ul>
+        <li data-lang-en="Promote business cooperation between the Philippines and Belgium."
+            data-lang-nl="Bevorderen van zakelijke samenwerking tussen de Filipijnen en België."
+            data-lang-fr="Promouvoir la coopération commerciale entre les Philippines et la Belgique."
+            data-lang-de="Förderung der geschäftlichen Zusammenarbeit zwischen den Philippinen und Belgien.">
+            Promote business cooperation between the Philippines and Belgium.
+        </li>
+        <li data-lang-en="Encourage investments and partnerships in trade, industry, and technology."
+            data-lang-nl="Stimuleren van investeringen en partnerschappen in handel, industrie en technologie."
+            data-lang-fr="Encourager les investissements et les partenariats dans le commerce, l'industrie et la technologie."
+            data-lang-de="Investitionen und Partnerschaften in Handel, Industrie und Technologie fördern.">
+            Encourage investments and partnerships in trade, industry, and technology.
+        </li>
+        <li data-lang-en="Support Filipino entrepreneurs and professionals in Belgium."
+            data-lang-nl="Ondersteunen van Filippijnse ondernemers en professionals in België."
+            data-lang-fr="Soutenir les entrepreneurs et professionnels philippins en Belgique."
+            data-lang-de="Unterstützung philippinischer Unternehmer und Fachkräfte in Belgien.">
+            Support Filipino entrepreneurs and professionals in Belgium.
+        </li>
+        <li data-lang-en="Foster cultural exchange and mutual understanding between the two nations."
+            data-lang-nl="Bevorderen van culturele uitwisseling en wederzijds begrip tussen beide landen."
+            data-lang-fr="Favoriser les échanges culturels et la compréhension mutuelle entre les deux nations."
+            data-lang-de="Förderung des kulturellen Austauschs und des gegenseitigen Verständnisses zwischen beiden Nationen.">
+            Foster cultural exchange and mutual understanding between the two nations.
+        </li>
+      </ul>
+    </section>
+
+    <section class="board">
+      <h2 data-lang-en="Board Members" data-lang-nl="Bestuursleden" data-lang-fr="Membres du Conseil" data-lang-de="Vorstandsmitglieder">Board Members</h2>
+      <p><strong>Mr. Ronny R.G. De Blaere</strong> — President (<a href="mailto:r.deblaere@pccb.io">r.deblaere@pccb.io</a>)</p>
+      <p><strong>Mr. Peter De Bruyn</strong> — Vice President (<a href="mailto:p.debruyn@pccb.io">p.debruyn@pccb.io</a>)</p>
+      <p><strong>Mr. Herbert Cockx</strong> — Treasurer (<a href="mailto:h.cockx@pccb.io">h.cockx@pccb.io</a>)</p>
+    </section>
+
+    <section class="partners">
+      <h2 data-lang-en="Our Partners" data-lang-nl="Onze Partners" data-lang-fr="Nos Partenaires" data-lang-de="Unsere Partner">Our Partners</h2>
+      <ul>
+        <li>Philippine Embassy in Brussels</li>
+        <li>Philippine Department of Trade and Industry</li>
+        <li>Philippine Consulate General in Flanders, Belgium</li>
+      </ul>
+    </section>
+
+    <section class="contact">
+      <h2 data-lang-en="Contact" data-lang-nl="Contact" data-lang-fr="Contact" data-lang-de="Kontakt">Contact</h2>
+      <p><strong>Address:</strong> Philippine Chamber of Commerce (PCCB), Bliekstraat 13, B-9800 Deinze</p>
+      <p><strong>Telephone:</strong> <a href="tel:+32468174388">0468 174388</a></p>
+      <p><strong>Email:</strong> <a href="mailto:info@pccb.io">info@pccb.io</a></p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; <span id="year"></span> Philippine Chamber of Commerce in Belgium (PCCB). All Rights Reserved.
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    function setLanguage(lang) {
+      document.querySelectorAll("[data-lang-" + lang + "]").forEach(el => {
+        el.textContent = el.getAttribute("data-lang-" + lang);
+      });
+    }
+  </script>
+
+</body>
+</html>
